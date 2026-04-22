@@ -2,8 +2,6 @@ package ru.tbank.patterns.service;
 
 import java.math.BigDecimal;
 import java.util.concurrent.CompletableFuture;
-import java.util.concurrent.Executor;
-import java.util.concurrent.Executors;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -13,7 +11,6 @@ import org.springframework.stereotype.Service;
 @RequiredArgsConstructor
 public class TransferCheckService {
 
-  private final Executor executor = Executors.newFixedThreadPool(3);
   private final ClientService clientService;
   private final LimitService limitService;
   private final ExchangeRateService exchangeRateService;
